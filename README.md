@@ -10,6 +10,7 @@ It exports devices and groups from pimatic and then monitors updates of variable
 
 ## Changelog
 ### **WORK IN PROGRESS**
+* (GermanBluefox) The port of the pimatic server (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)
 * (GermanBluefox) Updated dependencies and fixed repochecker issues (#73)
 
 ### 1.0.1 (2026-10-22)
