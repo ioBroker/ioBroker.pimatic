@@ -1,6 +1,6 @@
 {
   "name": "iobroker.pimatic",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "ioBroker pimatic Adapter",
   "author": {
     "name": "bluefox",

@@ -1,4 +1,8 @@
 # Older changes
+## 0.3.0 (2020.04.12)
+* (Apollon77) make auto decrypt compatible with js-controller 3.0
+* (Apollon77) Remove Admin 2 support
+
 ## 0.2.1 (2020.03.08)
 * (tehmilcho) Added Variables with Readonly false to the Sync
 * (bluefox) Refactoring (compact mode, ES6)

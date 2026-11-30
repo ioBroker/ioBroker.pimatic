@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "pimatic",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "news": {
+      "1.0.3": {
+        "en": "Version 1.0.2 was not published, because its integration tests failed with js-controller 8. This version contains its changes (`@iobroker/testing` 6.3.4)",
+        "de": "Version 1.0.2 wurde nicht veröffentlicht, da die Integrationstests mit JS-Controller 8 versagten. Diese Version hat Änderungen (`@iobroker /testing` 6.3.4)",
+        "ru": "Версия 1.0.2 не была опубликована из-за неудачных интеграционных тестов js-controller 8. Эта версия содержит изменения (`@iobroker /testing` 6.3.4)",
+        "pt": "A versão 1.0.2 não foi publicada porque o teste de integração falhou com o js-controller 8. Esta versão contém mudanças (`@iobroker /testing` 6.3.4)",
+        "nl": "Versie 1.0.2 is niet gepubliceerd omdat de integratietests met js-controller 8 zijn mislukt. Deze versie bevat de wijzigingen (`@iobroker /testing` 6.3.4)",
+        "fr": "La version 1.0.2 n'a pas été publiée car ses tests d'intégration ont échoué avec js-controller 8. Cette version inclut ses modifications (@iobroker /testing `6.3.4)",
+        "it": "La versione 1.0.2 non è stata pubblicata perché i test sono falliti con js-controller 8. Questa versione è modificata (`@iobroker /testing` 6.3.4)",
+        "es": "La versión 1.0.2 no se publicó porque sus pruebas de integración fallaron con js-controller 8. Esta versión contiene sus cambios (`@iobroker /testing` 6.3.4)",
+        "pl": "Wersja 1.0.2 nie została opublikowana, ponieważ jego testy integracyjne zawiodły z kontrolerem js-8. Ta wersja zawiera swoje zmiany (`@iobroker /testing` 6.3.4)",
+        "uk": "Версія 1.0.2 не була опублікована, оскільки її інтеграційні тести провалилися з js-контролером 8. Ця версія містить свої зміни (`@iobroker /testing` 6.3.4)",
+        "zh-cn": "版本 1.0.2 未发布，因为其集成测试在 js-controller 8 中失败。此版本包含其更改（`@iobroker /testing` 6.3.4）"
+      },
       "1.0.2": {
         "en": "The port of the pimatic server (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)\nUpdated dependencies and fixed repochecker issues (#73)",
         "de": "JS-Controller 8 listet den Port des Pimatic-Servers (`native.port`) nicht mehr als Instanz-Port auf (`common.declareUsedResources: false`)\nAbhängigkeiten und Repochecker behoben (#73)",
@@ -80,19 +93,6 @@
         "pl": "Dodano zmienne z Readonly false do synchronizacji\nReafaktoryzacja (tryb kompaktowy, ES6)",
         "uk": "До синхронізації додано змінні з Readonly false\nРефакторинг (компактний режим, ES6)",
         "zh-cn": "向同步添加了具有只读false的变量\n重构（紧凑模式，ES6）"
-      },
-      "0.1.5": {
-        "en": "add translation of config dialog",
-        "de": "Übersetzungen von Config-Dialog hinzugefügt",
-        "ru": "Добавлен перевод настроек",
-        "pt": "adicionada tradução da caixa de diálogo de configuração",
-        "nl": "vertaling van het configuratiedialoogvenster toegevoegd",
-        "fr": "ajout de la traduction de la boîte de dialogue de configuration",
-        "it": "aggiunta la traduzione della finestra di configurazione",
-        "es": "añadida la traducción del diálogo de configuración",
-        "pl": "dodano tłumaczenie okna konfiguracji",
-        "uk": "додано переклад діалогу налаштувань",
-        "zh-cn": "添加了配置对话框的翻译"
       }
     },
     "titleLang": {

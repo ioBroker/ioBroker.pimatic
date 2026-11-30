@@ -9,7 +9,7 @@ This adapter connects ioBroker with [pimatic](https://pimatic.org/).
 It exports devices and groups from pimatic and then monitors updates of variables.
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 1.0.3 (2026-11-30)
 * (GermanBluefox) Version 1.0.2 was not published, because its integration tests failed with js-controller 8. This version contains its changes (`@iobroker/testing` 6.3.4)
 
 ### 1.0.2 (2026-11-30)
@@ -31,10 +31,6 @@ It exports devices and groups from pimatic and then monitors updates of variable
 
 ### 0.3.2 (2023.03.22)
 * (Apollon77) Prepare for future js-controller versions
-
-### 0.3.0 (2020.04.12)
-* (Apollon77) make auto decrypt compatible with js-controller 3.0
-* (Apollon77) Remove Admin 2 support
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
