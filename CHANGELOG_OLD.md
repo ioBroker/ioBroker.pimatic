@@ -1,4 +1,8 @@
 # Older changes
+## 0.2.1 (2020.03.08)
+* (tehmilcho) Added Variables with Readonly false to the Sync
+* (bluefox) Refactoring (compact mode, ES6)
+
 ## 0.1.5 (2017.05.02)
 * (bluefox) add translation of config dialog
 

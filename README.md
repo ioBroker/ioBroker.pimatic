@@ -9,7 +9,7 @@ This adapter connects ioBroker with [pimatic](https://pimatic.org/).
 It exports devices and groups from pimatic and then monitors updates of variables.
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 1.0.2 (2026-11-30)
 * (GermanBluefox) The port of the pimatic server (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)
 * (GermanBluefox) Updated dependencies and fixed repochecker issues (#73)
 
@@ -32,10 +32,6 @@ It exports devices and groups from pimatic and then monitors updates of variable
 ### 0.3.0 (2020.04.12)
 * (Apollon77) make auto decrypt compatible with js-controller 3.0
 * (Apollon77) Remove Admin 2 support
-
-### 0.2.1 (2020.03.08)
-* (tehmilcho) Added Variables with Readonly false to the Sync
-* (bluefox) Refactoring (compact mode, ES6)
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

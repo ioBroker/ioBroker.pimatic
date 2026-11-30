@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "pimatic",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "news": {
+      "1.0.2": {
+        "en": "The port of the pimatic server (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)\nUpdated dependencies and fixed repochecker issues (#73)",
+        "de": "JS-Controller 8 listet den Port des Pimatic-Servers (`native.port`) nicht mehr als Instanz-Port auf (`common.declareUsedResources: false`)\nAbhängigkeiten und Repochecker behoben (#73)",
+        "ru": "Порт сервера pimatic (`native.port`) больше не указан js-controller 8 как порт, используемый экземпляром (`common.declareUsedResources: false`)\nОбновленные зависимости и исправлены проблемы с repochecker (#73)",
+        "pt": "A porta do servidor pimatic (`native.port`) não é mais listada pelo js-controller 8 como a porta usada pela instância (`common.declareusedResources: false`)\nDependências atualizadas e problemas de repochecker (#73)",
+        "nl": "De poort van de pimatic-server (`native.port`) wordt door js-controller 8 niet langer vermeld als poort die door de instantie wordt gebruikt (`common.declareUsedResources: false`)\nBijgewerkte afhankelijkheden en opgeloste problemen met de repochecker (#73)",
+        "fr": "Le port du serveur pimatic (`native.port`) n'est plus répertorié par js-controller 8 comme port utilisé par l'instance (`common.DeclarUsedResources : false`)\nDépendances mises à jour et problèmes de Repochecker résolus (#73)",
+        "it": "La porta del server pimatic (`native.port`) non è più elencata da js-controller 8 come porta usata dall'istanza (`common.declareUsedResources: false`)\nDipendenze aggiornate e repochecker risolti (#73)",
+        "es": "El puerto del servidor pimatic (`native.port`) ya no aparece en js-controller 8 como puerto utilizado por la instancia (`common.declareUsedResources: false`)\nSe actualizaron las dependencias y se corrigieron los repochecker (#73)",
+        "pl": "Port serwera pimatic (`native.port`) nie jest już wymieniany przez js-controller 8 jako port używany przez instancję (`common.declareUsedResources: false ')\nZaktualizowane zależności i naprawione problemy z ponownym sprawdzaniem (#73)",
+        "uk": "Порт сервера pimatic (`native.port`) більше не вказано js-контролером 8 як порт, який використовується екземпляром (`common.declareusedResources: false`)\nОновлені залежності та виправлені проблеми з перевіркою репочека (#73)",
+        "zh-cn": "js-controller 8 不再将 pimatic 服务器（`native.port`）的端口列为实例使用的端口（`common.DeclareUsedResources: false`）\n更新了依赖项并修复了 repochecker 问题 (#73)"
+      },
       "1.0.1": {
         "en": "Fixed issues reported by the repository checker: removed the \"prepare\" script, added `connectionType`, `dataSource` and `nogit`, admin >= 7.6.17 is required now, added Ukrainian translations, added xs/xl sizes in the configuration dialog and concurrency in the workflow (#64)",
         "de": "Vom Repository-Checker gemeldete Probleme behoben: „prepare“ -Skript entfernt, „ConnectionType“, „DataSource“ und „Nogit“ hinzugefügt, admin >= 7.6.17 ist jetzt nötig, Ukrainisch, XS/XL-Größen im Konfigurationsdialog und Parallelität im Workflow (#64)",
@@ -80,19 +93,6 @@
         "pl": "dodano tłumaczenie okna konfiguracji",
         "uk": "додано переклад діалогу налаштувань",
         "zh-cn": "添加了配置对话框的翻译"
-      },
-      "0.1.3": {
-        "en": "convert on/off to true/false\nRemove indicator.presence",
-        "de": "Konvertiere on/off nach true/false\nindicator.presence deaktiviert",
-        "ru": "Конвертировать on/off в true/false\nУбрана роль indicator.presence",
-        "pt": "converter on/off para true/false\nRemovido indicator.presence",
-        "nl": "on/off omzetten naar true/false\nindicator.presence verwijderd",
-        "fr": "conversion de on/off en true/false\nSuppression de indicator.presence",
-        "it": "conversione di on/off in true/false\nRimosso indicator.presence",
-        "es": "convertir on/off a true/false\nEliminado indicator.presence",
-        "pl": "konwersja on/off na true/false\nUsunięto indicator.presence",
-        "uk": "перетворення on/off на true/false\nВилучено indicator.presence",
-        "zh-cn": "将 on/off 转换为 true/false\n移除了 indicator.presence"
       }
     },
     "titleLang": {
